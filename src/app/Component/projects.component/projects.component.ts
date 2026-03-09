@@ -1,0 +1,75 @@
+import { CommonModule } from '@angular/common';
+import { Component } from '@angular/core';
+import { Router } from '@angular/router';
+
+@Component({
+  selector: 'app-projects',
+  standalone: true,
+  imports: [CommonModule],
+  templateUrl: './projects.component.html',
+  styleUrls: ['./projects.component.css']
+})
+export class ProjectsComponent {
+  activeFilter = 'All';
+  filters = ['All', 'Excel', 'Power BI', 'SQL'];
+
+  projects = [
+    {
+      id: 'sales-analysis',
+      title: 'Sales Analysis',
+      description: 'Built an end-to-end sales analytics solution using Excel, Power Query, PivotTables, and data modeling to analyze four years of retail transaction data (2015–2018).',
+      image: 'assets/Projects_data/sales-analysis/1.png',
+      technologies: ['Excel', 'Power Query', 'PivotTables', 'Data Modeling', 'ETL'],
+      category: 'Excel',
+      github: 'https://github.com/samehmohamed2610/Sales-Analysis.git',
+      details: `Built an end-to-end sales analytics solution using Excel, Power Query, PivotTables, and data modeling 
+                to analyze four years of retail transaction data (2015–2018). Designed ETL workflows for data cleaning 
+                and developed a star-schema data model connecting orders, customers, and products. Created interactive 
+                dashboards for geographic sales analysis, financial KPIs (revenue, profit margin, YoY growth), 
+                customer segmentation, and product profitability.`,
+    },
+    {
+      id: 'food-mart',
+      title: 'Food Mart Retail Analysis',
+      description: 'Built an end-to-end retail analytics solution analyzing $1.76M in sales across three domains: overview, customers, and products.',
+      image: 'assets/Projects_data/Food_Mart_Retail_Analysis/1.jpeg',
+      technologies: ['Power BI', 'Power Query', 'DAX', 'Data Modeling', 'Star Schema'],
+      category: 'Power BI',
+      github: 'https://github.com/samehmohamed2610/Data-Food-Mart-Retail.git',
+      details: `Built an end-to-end retail analytics solution using Power Query for data cleansing and transformation, 
+                Power BI for star-schema data modeling, and DAX for advanced calculations. Analyzed $1.76M in retail 
+                sales data across three domains: overview, customers, and products. Developed dynamic dashboards 
+                highlighting a 59.7% profit margin, $171.6 average customer spend, and regional performance to 
+                support strategic decision-making.`,
+    },
+    {
+      id: 'hotel-analysis',
+      title: 'Sunset Haven Hotels Booking Analytics',
+      description: 'Built an end-to-end Power BI solution analyzing $3.94M in hotel revenue across three branches and 2,000 bookings.',
+      image: 'assets/Projects_data/Sunset_Haven_Hotels/2.png',
+      technologies: ['Power BI', 'Power Query', 'DAX', 'Star Schema', 'KPI Dashboards'],
+      category: 'Power BI',
+      github: 'https://github.com/samehmohamed2610/Hotel-Analysis.git',
+      details: `Built an end-to-end Power BI solution using Power Query for data cleansing, star-schema data modeling, 
+                and DAX to analyze $3.94M in hotel revenue across three branches and 2,000 bookings. Developed 
+                optimized data models and measures to track key performance indicators, including cancellation rate, 
+                guest satisfaction, and repeat guest behavior. Created interactive dashboards highlighting a 14.65% 
+                cancellation rate, 5.47/6 guest satisfaction score, and 29.75% repeat guest rate.`,
+    }
+  ];
+
+  constructor(private router: Router) {}
+
+  get filteredProjects() {
+    if (this.activeFilter === 'All') return this.projects;
+    return this.projects.filter(p => p.category === this.activeFilter);
+  }
+
+  setActiveFilter(filter: string): void {
+    this.activeFilter = filter;
+  }
+
+  goToDetail(id: string): void {
+    this.router.navigate(['/project', id]);
+  }
+}

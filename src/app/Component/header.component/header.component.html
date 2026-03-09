@@ -1,0 +1,48 @@
+<header class="fixed top-0 left-0 w-full z-50 bg-[#0a1628] backdrop-blur-sm shadow-sm border-b border-[#1e3a5f]">
+  <nav class="max-w-7xl mx-auto flex items-center justify-between px-0 md:px-0 h-16">
+
+    <!-- Left: Portfolio title -->
+    <h1 class="text-2xl font-bold cursor-default select-none" data-aos="fade-right" data-aos-delay="100">
+      <span class="bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent">Sameh</span>
+      <span class="text-white"> </span>
+      <span class="bg-gradient-to-r from-purple-400 to-indigo-400 bg-clip-text text-transparent"> Elaraby</span>
+    </h1>
+
+    <!-- Desktop Links -->
+    <ul class="hidden md:flex space-x-10 font-semibold text-gray-300">
+      <li *ngFor="let navItem of navItems; let i = index" data-aos="fade-down" [attr.data-aos-delay]="i * 100">
+        <a [href]="navItem.href" (click)="closeMobileMenu()" [class.active]="activeHash === navItem.href"
+          class="relative text-lg transition-colors duration-300 hover:text-pink-400 group">
+          {{ navItem.label }}
+          <span
+            class="absolute left-0 bottom-[-4px] h-0.5 bg-gradient-to-r from-pink-400 to-indigo-400 transition-all duration-300 w-0 group-hover:w-full"
+            [class.w-full]="activeHash === navItem.href">
+          </span>
+        </a>
+      </li>
+    </ul>
+
+    <!-- Mobile menu button -->
+    <button class="md:hidden p-2 rounded-md hover:bg-[#1e3a5f] transition" (click)="toggleMobileMenu()"
+      aria-label="Toggle navigation menu" [attr.aria-expanded]="isMobileMenuOpen">
+      <svg *ngIf="!isMobileMenuOpen" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-300" fill="none"
+        viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+      <svg *ngIf="isMobileMenuOpen" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-300" fill="none"
+        viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Mobile menu -->
+    <ul *ngIf="isMobileMenuOpen"
+      class="absolute top-full left-0 w-full bg-[#0a1628] shadow-md border-t border-[#1e3a5f] md:hidden py-4 px-0 space-y-4 font-semibold text-gray-300">
+      <li *ngFor="let navItem of navItems">
+        <a [href]="navItem.href" (click)="closeMobileMenu()" class="block text-lg hover:text-pink-400 transition px-6">
+          {{ navItem.label }}
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header>

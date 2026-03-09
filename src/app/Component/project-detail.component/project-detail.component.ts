@@ -1,0 +1,214 @@
+import { CommonModule } from '@angular/common';
+import { Component, OnInit, OnDestroy } from '@angular/core';
+import { ActivatedRoute, Router, NavigationStart } from '@angular/router';
+import { Subscription } from 'rxjs';
+
+@Component({
+  selector: 'app-project-detail',
+  standalone: true,
+  imports: [CommonModule],
+  templateUrl: './project-detail.component.html',
+  styleUrls: ['./project-detail.component.css']
+})
+export class ProjectDetailComponent implements OnInit, OnDestroy {
+  selectedImage = '';
+  lightboxOpen = false;
+  currentImageIndex = 0;
+  private routerSub!: Subscription;
+
+  projects = [
+    {
+      id: 'sales-analysis',
+      title: 'Sales Analysis',
+      technologies: ['Excel', 'Power Query', 'PivotTables', 'Data Modeling', 'ETL'],
+      category: 'Excel',
+      github: 'https://github.com/samehmohamed2610/Sales-Analysis.git',
+      details: `The Sales Analysis Dashboard is a multi-page interactive Excel solution providing a comprehensive view of retail sales performance across financial metrics, products, geography, and customer segments over 4 years (2015–2018).
+        🎛️ Global Filters Page
+        A dedicated filter panel displaying 5 core KPIs alongside interactive slicers:
+        - Total Sales ($2,297,201), Total Profit ($286,397), # Orders (9,994), Max of Sales ($22,638), and Min of Sales ($0.44).
+        - Region slicer: Central, East, South, West.
+        - Segment slicer: Consumer, Corporate, Home Office.
+        - Year slicer: 2015, 2016, 2017, 2018.
+
+        💰 Financial Dashboard Page
+        Tracks financial performance with 6 key visuals:
+        - Monthly Sales line chart shows sales fluctuations across all months — peaking in November at $352K and lowest in February at $60K.
+        - Quarterly Sales donut chart segments: Q4 leading at $614K, Q3 ($446K), Q1 ($378K), and Q2 ($360K).
+        - Yearly Sales bar chart shows consistent growth from $484K (2015) to $733K (2018).
+        - Sales Peak Seasons combo chart overlays total sales and order count by month — November and December are the peak season.
+        - Avg Shipping Time Per Month bar chart shows January and April averaging the longest at 4.2 days, March the fastest at 3.7 days.
+        - Monthly Sales Growth Rate bar chart highlights the highest growth in October (127.31%) and biggest drop in January (-43.63%).
+
+        📦 Products Dashboard Page
+        Analyzes product-level profitability with 4 key visuals:
+        - Sub-Category with Highest Profit Margin grouped bar chart compares Total Sales vs Profit across all sub-categories — Phones ($330K) and Chairs ($328K) lead in sales.
+        - Sales by Category pie chart segments: Technology ($742K), Furniture ($836K), and Office Supplies ($719K).
+        - Order Distribution by Ship Mode bar chart shows Standard Class dominating at 5,968 orders, followed by Second Class (1,945), First Class (1,538), and Same Day (543).
+        - Top 10 Products by Profit bar chart — Canon ImageCLASS leads at $25,199.
+        - Top 10 Products with Negative Profit bar chart — identifies loss-making products with the worst being a Cubify 3D Printer at -$8,880.
+
+        🗺️ Geographic Dashboard Page
+        Analyzes regional and city-level performance with 4 key visuals:
+        - Top 10 Cities by Sales horizontal bar chart — New York City leads at $211K followed by Los Angeles ($142K) and Philadelphia ($101K).
+        - Avg Profit Margin Per Region donut chart segments: East (13%), West (30%), Central (12%), and South (12%).
+        - Top 10 Cities Avg Order Value by City bar chart — Atlanta leads at $895, followed by Monroe ($638) and Thomasville ($632).
+        - Sales by State US map visualizes total sales of $2,297,200.86 across all states — California is the largest contributor.
+
+        👥 Customers Dashboard Page
+        Examines customer behavior across segments with 4 key visuals:
+        - Avg Order Value per Segment bar chart — Home Office ($240.97) leads, followed by Corporate ($233.82) and Consumer ($223.73).
+        - Sales Distribution by Segment donut chart — Consumer dominates at 50.56%, Corporate at 30.74%, and Home Office at 18.70%.
+        - Distinct Customers per Segment donut chart — Consumer (409), Corporate (236), and Home Office (148).
+        - Top 10 Customers by Total Purchases — Sean Miller leads at $25K followed by Tamara Chand ($19K) and Tom Ashbrook ($15K).
+        - Profit to Sales Ratio by Category grouped bar chart — Technology generates $145K profit on $836K sales, Office Supplies $122K on $719K, and Furniture only $18K on $742K.`,
+              images: [
+        'assets/Projects_data/sales-analysis/1.png',
+        'assets/Projects_data/sales-analysis/2.png',
+        'assets/Projects_data/sales-analysis/3.png',
+        'assets/Projects_data/sales-analysis/4.png',
+        'assets/Projects_data/sales-analysis/5.png',
+      ]
+    },
+    {
+      id: 'food-mart',
+      title: 'Food Mart Retail Analysis',
+      technologies: ['Power BI', 'Power Query', 'DAX', 'Data Modeling', 'Star Schema'],
+      category: 'Power BI',
+      github: 'https://github.com/samehmohamed2610/Data-Food-Mart-Retail.git',
+      details: `The Food Mart Retail Analysis Dashboard is a multi-page interactive Power BI solution designed to provide a 360° view of retail performance across sales, customers, and products.
+          📌 Overview Page
+          Tracks the overall business health with 5 core KPIs: Total Sales ($1.76M), Gross Profit ($1.05M), Profit Margin (59.7%), Total Returns (17.43K), and Net Sales ($1.75M).
+          - Sales & Profit by Month chart reveals seasonal trends across all 12 months, with peak sales reaching $177K in December.
+          - Total Sales by Product Name bar chart ranks the top 20 brands, with Hermanos leading at $57K followed by Tell Tale and Ebony.
+          - Total Sales by Region highlights North West as the top-performing region at $847.83K, followed by Mexico Central ($330.36K) and South West ($320.80K).
+          - A detailed customer-level table shows individual sales amounts, quantities, gross profit, and return amounts.
+
+          👥 Customers Page
+          Focuses on customer behavior with 5 KPIs: Total Customers (10.28K), Unique Customers (8,842), Avg Spend Per Customer ($171.6), Avg Order Value ($6.54), and Customer Frequency (673).
+          - Sales & Profit by Gender chart compares female ($851.73K) vs male ($872.82K) sales performance.
+          - Total Sales by Member Card donut chart segments loyalty tiers: Bronze (55.91%), Normal (23.06%), Golden (12.68%), and Silver (8.36%).
+          - Top Customers by Profit ranked list identifies highest-value customers led by Ida Rodriguez ($1.34K).
+          - Total Return by Month line chart tracks return trends showing a spike in November–December reaching 1.72K.
+
+          📦 Products Page
+          Covers product-level performance with 5 KPIs: Total Quantity (833.5K), Avg Price ($2.12), Total Cost ($711.7K), Total Returns (8,289), and Total Products (1,560).
+          - Total Return & Quantity by Month combo chart overlays return amounts against quantity sold across all months.
+          - Total Quantity by Product Brand ranks 18 brands with Hermanos leading at 24.7K units.
+          - Store-level Profit comparison bar chart breaks down sales and gross profit across 24 store locations, with Store 13 topping at $170.40K.
+          - Product detail table lists individual product sales, quantity, gross profit, and return amounts.
+
+          🔍 Decomposition Tree Page
+          Provides interactive drill-down analysis of the full $1,764,546.44 in total sales.
+          - Allows users to break down sales hierarchically by product name then by store city.
+          - Displays 4 summary KPIs alongside: Profit Margin (59.7%), Avg Spend Per Customer (171.6), Total Return (17.43K), and Avg Order Value (6.54).
+          - Enables root-cause analysis to identify which products and locations drive or drag overall performance.
+
+          🎛️ Global Filters
+          All pages support Month Name (dropdown) and Quarter (1–4 toggle buttons) slicers for dynamic time-based filtering across all visuals simultaneously.`,
+      images: [
+        'assets/Projects_data/Food_Mart_Retail_Analysis/1.jpeg',
+        'assets/Projects_data/Food_Mart_Retail_Analysis/2.jpeg',
+        'assets/Projects_data/Food_Mart_Retail_Analysis/3.jpeg',
+        'assets/Projects_data/Food_Mart_Retail_Analysis/4.jpeg',
+        'assets/Projects_data/Food_Mart_Retail_Analysis/5.jpeg',
+      ]
+    },
+    {
+      id: 'hotel-analysis',
+      title: 'Sunset Haven Hotels Booking Analytics',
+      technologies: ['Power BI', 'Power Query', 'DAX', 'Star Schema', 'KPI Dashboards'],
+      category: 'Power BI',
+      github: 'https://github.com/samehmohamed2610/Hotel-Analysis.git',
+      details: `The Sunset Haven Hotels Booking Analytics Dashboard is a multi-page interactive Power BI solution providing a comprehensive view of hotel performance across finance, branches, customers, and room services.
+
+📌 Navigation Page
+A clean landing page with 4 navigation buttons linking to the 4 main dashboard pages:
+- Financial and Operational Performance
+- Branch Performance Analysis
+- Customer Insights and Loyalty
+- Services and Room Analysis
+
+💰 Financial and Operational Performance Page
+Tracks overall financial health with 4 core KPIs: Total Revenue (3.94M), Revenue YTD (374.57K), Revenue Growth YoY (23.52%), and Revenue Per Booking (1.97K).
+- Total Revenue by Month line charts track monthly trends for each branch separately — Sunset Haven Airport peaked at 135K and Beachfront at 143K.
+- Total Revenue by Quarter bar chart shows Q2 leading at 1.06M followed by Q1 (1.04M), Q4 (0.93M), and Q3 (0.91M).
+- Branch comparison table breaks down Total Revenue, Total Bookings, Cancellation Rate, and Avg Guest Satisfaction across all 3 branches — Total bookings: 2,000 with a 14.65% cancellation rate and 5.47 avg satisfaction.
+- Monthly Revenue area chart with goal tracking shows current performance at 46.20K vs goal of 61.08K.
+- Cancellation Rate gauge visual displays the overall 14.65% rate.
+
+🏨 Branch Performance Analysis Page
+Compares performance across the 3 hotel branches with 4 KPIs: Total Revenue (3.94M), Avg Extras Cost (149.41), Total Bookings (2,000), and Avg Satisfaction by Branch (5.47).
+- Interactive US Map plots branch locations showing Avg Satisfaction and Total Revenue by geographic location.
+- Total Revenue by Hotel Branch donut chart segments: Beachfront (35.2%), Airport (33.51%), and Downtown (31.29%).
+- Total Revenue by Branch bar chart confirms Beachfront leading at 1.39M, Airport at 1.32M, and Downtown at 1.23M.
+
+👥 Customer Insights and Loyalty Page
+Analyzes guest behavior with 4 KPIs: Total Revenue (3.94M), Total Bookings (2,000), Repeat Guest Count (595), and High Satisfaction Rate (31.95%).
+- Guest by Month combo chart tracks Repeat Guest Count and Repeat Guest Rate monthly — peaking in September at 31.3%.
+- Total Bookings by Gender and Age Group bar chart compares female vs male bookings across 5 age groups (18-25, 26-35, 36-45, 46-55, 56+).
+- Revenue by City treemap highlights top revenue cities: New York (705.56K), Miami (660.71K), Orlando (657.02K), Las Vegas (655.73K), Chicago (636.90K), and Los Angeles (621.50K).
+
+🔍 Decomposition Tree Page
+Provides drill-down analysis of the full 3,937,417.96 in total revenue.
+- Breaks down revenue hierarchically by Age Group then Gender then Location.
+- Age Group 56+ leads at 827K, followed by 18-25 (792K), 46-55 (788K), 36-45 (767K), and 26-35 (762K).
+- Female guests (405K) vs Male guests (387K) in the 18-25 segment.
+- City-level breakdown shows Las Vegas (83.4K) and Orlando (81.8K) as top locations for female 18-25 guests.
+
+🛏️ Services and Room Analysis Page
+Evaluates room type performance with 4 KPIs: Total Revenue (3.94M), Repeat Guest Count (294.09), High Satisfaction Count (608), and High Satisfaction Rate (31.95%).
+- Avg Satisfaction by Room Type bar chart ranks: Double (5.49), Suite (5.48), Single (5.47), and Penthouse (5.44).
+- Cancellation and Loyalty Member Rate by Room Type bar chart shows Single rooms with the highest cancellation (16.36%) and Suite rooms with the highest loyalty rate (38.14%).
+- Revenue Breakdown by Room Type chart compares Avg Room Rate vs Avg Extras Cost: Single (303 + 152), Suite (297 + 148), Penthouse (291 + 146), and Double (286 + 152).`,
+    images: [
+        'assets/Projects_data/Sunset_Haven_Hotels/1.png',
+        'assets/Projects_data/Sunset_Haven_Hotels/2.png',
+        'assets/Projects_data/Sunset_Haven_Hotels/3.png',
+        'assets/Projects_data/Sunset_Haven_Hotels/4.png',
+        'assets/Projects_data/Sunset_Haven_Hotels/5.png',
+      ]
+    }
+  ];
+
+  project: any = null;
+
+  constructor(private route: ActivatedRoute, private router: Router) { }
+
+  ngOnInit(): void {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+    const id = this.route.snapshot.paramMap.get('id');
+    this.project = this.projects.find(p => p.id === id) || null;
+    this.currentImageIndex = 0;
+
+    this.routerSub = this.router.events.subscribe(event => {
+      if (event instanceof NavigationStart && event.navigationTrigger === 'popstate') {
+        setTimeout(() => {
+          const el = document.getElementById('projects');
+          if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }, 300);
+      }
+    });
+  }
+
+  ngOnDestroy(): void {
+    if (this.routerSub) this.routerSub.unsubscribe();
+  }
+
+  nextImage(): void {
+    this.currentImageIndex = (this.currentImageIndex + 1) % this.project.images.length;
+  }
+
+  prevImage(): void {
+    this.currentImageIndex = (this.currentImageIndex - 1 + this.project.images.length) % this.project.images.length;
+  }
+
+  goBack(): void {
+    this.router.navigate(['/']).then(() => {
+      setTimeout(() => {
+        const el = document.getElementById('projects');
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+      }, 100);
+    });
+  }
+}
