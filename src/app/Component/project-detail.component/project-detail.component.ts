@@ -175,15 +175,43 @@ Evaluates room type performance with 4 KPIs: Total Revenue (3.94M), Repeat Guest
   technologies: ['Power BI', 'Power Query', 'DAX', 'Data Modeling', 'Bookmarks', 'Drillthrough', 'KPI Dashboards'],
   category: 'Power BI',
   github: 'https://github.com/samehmohamed2610/IceCream-Analysis.git',
-  details: `Ice Cream Sales Analysis is an interactive Power BI dashboard built to analyze sales performance, branch operations, product performance, employee contribution, discounts, and time-based trends for an ice cream business.
-The dashboard includes a clean navigation page that allows users to move between the main report sections: Executive Dashboard, Branch Operations, Product & Inventory, and Sales & Time Analysis.
-The Executive Dashboard provides a high-level overview of business performance, including 299K in total sales, 9K total quantity sold, and an average order value of 116.31. It analyzes sales by branch, payment method, product, and monthly trends across 2023, 2024, and 2025. The report also highlights Cairo as the top-performing branch and Cone as the highest-selling product.
-The Branch Operations page compares branch performance across Cairo, Unknown, Mansoura, Tanta, and Alex. It shows total sales by branch, average order value, discount rate, city-level sales distribution, and branch ranking. Cairo leads with 101,670 in total sales, 2,953 quantity sold, and a 34.00% branch contribution.
-The Product & Inventory page focuses on product-level performance, gross sales, discount behavior, quantity sold, and category contribution. Cone ranks as the top product with 90,430 in total sales and 30.24% category contribution, followed by Ice Cream Cup with 86,835 in sales and 29.04% contribution. The page also includes price versus quantity analysis to compare product demand and pricing behavior.
-The Sales & Time Analysis page evaluates employee performance and seasonal sales trends. It tracks 7 total employees, 42.72K average sales per employee, and 46.25% discounted invoices. Ahmed is identified as the top employee with 75,865 in total sales. The page also compares sales by season, with Winter leading at 78K, followed by Spring, Autumn, and Summer.
-The project also includes a Drillthrough page for deeper time-based analysis. Users can drill into sales by year, quarter, month, and day of week to understand detailed performance patterns. The drillthrough view highlights key time insights such as Friday as the top day of week, Winter as the top season, October as the top month, and year-over-year growth performance.
-Bookmarks were used to create a cleaner and more professional user experience by placing filters inside a hidden filter panel. This keeps slicers accessible without taking up unnecessary dashboard space, allowing users to filter the report while keeping the main pages focused on insights and visuals.
-Overall, this project demonstrates a complete Power BI workflow, including data cleaning with Power Query, data modeling, DAX calculations, KPI development, interactive navigation, bookmarks, drillthrough analysis, and dashboard storytelling. The report turns raw ice cream sales data into actionable insights for improving sales performance, product strategy, branch operations, and employee productivity.`,
+  details: `The Ice Cream Sales Analysis Dashboard is a multi-page interactive Power BI solution designed to provide a 360° view of business performance across sales, branches, products, and employees.
+
+🏠 Executive Dashboard
+Tracks overall business health with 3 core KPIs: Total Sales (299K), Total Quantity Sold (9K), and Average Order Value (116.31).
+- Sales by Branch chart ranks all locations, with Cairo identified as the top-performing branch.
+- Sales by Product highlights Cone as the highest-selling product across all categories.
+- Monthly Trend chart covers sales performance across 2023, 2024, and 2025, revealing year-over-year growth patterns.
+- Payment method breakdown provides insight into customer purchasing behavior across all transactions.
+
+🏪 Branch Operations Page
+Compares branch performance across Cairo, Mansoura, Tanta, Alex, and Unknown with 5 key metrics per branch.
+- Total Sales by Branch bar chart ranks locations, with Cairo leading at 101,670 in total sales and 34.00% branch contribution.
+- Average Order Value and Discount Rate comparison reveals pricing and discount behavior differences across branches.
+- City-level Sales Distribution map visualizes geographic concentration of revenue.
+- Branch Ranking table shows quantity sold (2,953 units for Cairo) alongside sales contribution percentages.
+
+📦 Product & Inventory Page
+Focuses on product-level performance with gross sales, discount behavior, quantity sold, and category contribution.
+- Cone ranks as the top product with 90,430 in total sales and 30.24% category contribution.
+- Ice Cream Cup follows with 86,835 in total sales and 29.04% contribution.
+- Price vs. Quantity scatter chart compares product demand against pricing to identify high-value and high-volume items.
+- Discount behavior analysis highlights which products carry the highest discount rates and their impact on gross sales.
+
+📅 Sales & Time Analysis Page
+Evaluates employee performance and seasonal trends with 3 core KPIs: Total Employees (7), Average Sales Per Employee (42.72K), and Discounted Invoices Rate (46.25%).
+- Employee Performance ranked list identifies top contributors, with Ahmed leading at 75,865 in total sales.
+- Sales by Season chart reveals Winter as the top season at 78K, followed by Spring, Autumn, and Summer.
+- Time-based trend visuals support workforce planning and seasonal inventory decisions.
+
+🔍 Drillthrough Page
+Provides deep-dive time-based analysis accessible from any main report page.
+- Users can drill into sales by Year, Quarter, Month, and Day of Week for granular performance patterns.
+- Key time insights include Friday as the top day of the week, October as the top month, and Winter as the top season.
+- Year-over-year growth comparison is available directly within the drillthrough view.
+
+🎛️ Global Filters & Bookmarks
+Bookmarks were used to house all slicers inside a hidden filter panel, keeping the main pages clean and focused on insights. Users can reveal filters on demand without sacrificing dashboard space. All pages support dynamic filtering across visuals simultaneously.`,
   images: [
     'assets/Projects_data/IceCream_Analysis/1.png',
     'assets/Projects_data/IceCream_Analysis/2.png',
