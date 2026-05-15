@@ -22,10 +22,10 @@ export class ProjectsComponent {
       technologies: ['Excel', 'Power Query', 'PivotTables', 'Data Modeling', 'ETL'],
       category: 'Excel',
       github: 'https://github.com/samehmohamed2610/Sales-Analysis.git',
-      details: `Built an end-to-end sales analytics solution using Excel, Power Query, PivotTables, and data modeling 
-                to analyze four years of retail transaction data (2015–2018). Designed ETL workflows for data cleaning 
-                and developed a star-schema data model connecting orders, customers, and products. Created interactive 
-                dashboards for geographic sales analysis, financial KPIs (revenue, profit margin, YoY growth), 
+      details: `Built an end-to-end sales analytics solution using Excel, Power Query, PivotTables, and data modeling
+                to analyze four years of retail transaction data (2015–2018). Designed ETL workflows for data cleaning
+                and developed a star-schema data model connecting orders, customers, and products. Created interactive
+                dashboards for geographic sales analysis, financial KPIs (revenue, profit margin, YoY growth),
                 customer segmentation, and product profitability.`,
     },
     {
@@ -36,10 +36,10 @@ export class ProjectsComponent {
       technologies: ['Power BI', 'Power Query', 'DAX', 'Data Modeling', 'Star Schema'],
       category: 'Power BI',
       github: 'https://github.com/samehmohamed2610/Data-Food-Mart-Retail.git',
-      details: `Built an end-to-end retail analytics solution using Power Query for data cleansing and transformation, 
-                Power BI for star-schema data modeling, and DAX for advanced calculations. Analyzed $1.76M in retail 
-                sales data across three domains: overview, customers, and products. Developed dynamic dashboards 
-                highlighting a 59.7% profit margin, $171.6 average customer spend, and regional performance to 
+      details: `Built an end-to-end retail analytics solution using Power Query for data cleansing and transformation,
+                Power BI for star-schema data modeling, and DAX for advanced calculations. Analyzed $1.76M in retail
+                sales data across three domains: overview, customers, and products. Developed dynamic dashboards
+                highlighting a 59.7% profit margin, $171.6 average customer spend, and regional performance to
                 support strategic decision-making.`,
     },
     {
@@ -50,12 +50,27 @@ export class ProjectsComponent {
       technologies: ['Power BI', 'Power Query', 'DAX', 'Star Schema', 'KPI Dashboards'],
       category: 'Power BI',
       github: 'https://github.com/samehmohamed2610/Hotel-Analysis.git',
-      details: `Built an end-to-end Power BI solution using Power Query for data cleansing, star-schema data modeling, 
-                and DAX to analyze $3.94M in hotel revenue across three branches and 2,000 bookings. Developed 
-                optimized data models and measures to track key performance indicators, including cancellation rate, 
-                guest satisfaction, and repeat guest behavior. Created interactive dashboards highlighting a 14.65% 
+      details: `Built an end-to-end Power BI solution using Power Query for data cleansing, star-schema data modeling,
+                and DAX to analyze $3.94M in hotel revenue across three branches and 2,000 bookings. Developed
+                optimized data models and measures to track key performance indicators, including cancellation rate,
+                guest satisfaction, and repeat guest behavior. Created interactive dashboards highlighting a 14.65%
                 cancellation rate, 5.47/6 guest satisfaction score, and 29.75% repeat guest rate.`,
-    }
+    },
+  {
+  id: 'IceCream_Analysis',
+  title: 'Ice Cream Sales Analysis',
+  description: 'Built an interactive Power BI dashboard analyzing 299K in total sales, 9K quantity sold, branch performance, product demand, employee contribution, and time-based sales trends.',
+  image: 'assets/Projects_data/IceCream_Analysis/1.png',
+  technologies: ['Power BI', 'Power Query', 'DAX', 'Data Modeling','Star Schema', 'KPI Dashboards'],
+  category: 'Power BI',
+  github: 'https://github.com/samehmohamed2610/Ice-Cream-Sales.git',
+  details: `Developed an end-to-end Power BI analytics solution for an ice cream sales dataset, covering data cleaning,
+            transformation, data modeling, DAX measure creation, interactive navigation, bookmarks, and drillthrough analysis.
+            The dashboard analyzes 299K in total sales, 9K quantity sold, an average order value of 116.31, branch performance,
+            product-level demand, employee sales contribution, discount behavior, payment methods, and seasonal trends. Bookmarks
+            were used to create a hidden filter panel, keeping slicers accessible without taking dashboard space, while drillthrough
+            enables deeper analysis by year, quarter, month, and day of week.`,
+}
   ];
 
   constructor(private router: Router) {}

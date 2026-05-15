@@ -168,7 +168,31 @@ Evaluates room type performance with 4 KPIs: Total Revenue (3.94M), Repeat Guest
         'assets/Projects_data/Sunset_Haven_Hotels/4.png',
         'assets/Projects_data/Sunset_Haven_Hotels/5.png',
       ]
-    }
+    },
+   {
+  id: 'IceCream_Analysis',
+  title: 'Ice Cream Sales Analysis',
+  technologies: ['Power BI', 'Power Query', 'DAX', 'Data Modeling', 'Bookmarks', 'Drillthrough', 'KPI Dashboards'],
+  category: 'Power BI',
+  github: 'https://github.com/samehmohamed2610/IceCream-Analysis.git',
+  details: `Ice Cream Sales Analysis is an interactive Power BI dashboard built to analyze sales performance, branch operations, product performance, employee contribution, discounts, and time-based trends for an ice cream business.
+The dashboard includes a clean navigation page that allows users to move between the main report sections: Executive Dashboard, Branch Operations, Product & Inventory, and Sales & Time Analysis.
+The Executive Dashboard provides a high-level overview of business performance, including 299K in total sales, 9K total quantity sold, and an average order value of 116.31. It analyzes sales by branch, payment method, product, and monthly trends across 2023, 2024, and 2025. The report also highlights Cairo as the top-performing branch and Cone as the highest-selling product.
+The Branch Operations page compares branch performance across Cairo, Unknown, Mansoura, Tanta, and Alex. It shows total sales by branch, average order value, discount rate, city-level sales distribution, and branch ranking. Cairo leads with 101,670 in total sales, 2,953 quantity sold, and a 34.00% branch contribution.
+The Product & Inventory page focuses on product-level performance, gross sales, discount behavior, quantity sold, and category contribution. Cone ranks as the top product with 90,430 in total sales and 30.24% category contribution, followed by Ice Cream Cup with 86,835 in sales and 29.04% contribution. The page also includes price versus quantity analysis to compare product demand and pricing behavior.
+The Sales & Time Analysis page evaluates employee performance and seasonal sales trends. It tracks 7 total employees, 42.72K average sales per employee, and 46.25% discounted invoices. Ahmed is identified as the top employee with 75,865 in total sales. The page also compares sales by season, with Winter leading at 78K, followed by Spring, Autumn, and Summer.
+The project also includes a Drillthrough page for deeper time-based analysis. Users can drill into sales by year, quarter, month, and day of week to understand detailed performance patterns. The drillthrough view highlights key time insights such as Friday as the top day of week, Winter as the top season, October as the top month, and year-over-year growth performance.
+Bookmarks were used to create a cleaner and more professional user experience by placing filters inside a hidden filter panel. This keeps slicers accessible without taking up unnecessary dashboard space, allowing users to filter the report while keeping the main pages focused on insights and visuals.
+Overall, this project demonstrates a complete Power BI workflow, including data cleaning with Power Query, data modeling, DAX calculations, KPI development, interactive navigation, bookmarks, drillthrough analysis, and dashboard storytelling. The report turns raw ice cream sales data into actionable insights for improving sales performance, product strategy, branch operations, and employee productivity.`,
+  images: [
+    'assets/Projects_data/IceCream_Analysis/1.png',
+    'assets/Projects_data/IceCream_Analysis/2.png',
+    'assets/Projects_data/IceCream_Analysis/3.png',
+    'assets/Projects_data/IceCream_Analysis/4.png',
+    'assets/Projects_data/IceCream_Analysis/5.png',
+    'assets/Projects_data/IceCream_Analysis/6.png',
+  ]
+}
   ];
 
   project: any = null;
