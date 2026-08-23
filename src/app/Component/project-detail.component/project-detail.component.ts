@@ -220,6 +220,225 @@ Bookmarks were used to house all slicers inside a hidden filter panel, keeping t
     'assets/Projects_data/IceCream_Analysis/5.png',
     'assets/Projects_data/IceCream_Analysis/6.png',
   ]
+},
+  {
+  id: 'Customer_Churn_Analysis',
+  title: 'Customer Churn Analysis',
+  technologies: [
+    'Power BI',
+    'Power Query',
+    'DAX',
+    'Data Modeling',
+    'Bookmarks',
+    'Drillthrough',
+    'KPI Dashboards'
+  ],
+  category: 'Power BI',
+  github: 'https://github.com/samehmohamed2610/Customer-Churn-Analysis.git',
+  details: `📊 TELCO CUSTOMER CHURN ANALYSIS
+
+An end-to-end Business Intelligence project built in Power BI that analyzes why customers leave, which segments are most at risk, how much revenue is lost, and what can be done about it.
+
+Developed by: Sameh Elaraby
+
+
+📌 OVERVIEW
+
+Churn is one of the biggest threats to any subscription business: every lost customer removes recurring revenue and reduces long-term customer value.
+
+This report studies customer demographics, tenure, contracts, charges, payment methods, subscribed services, and support interactions to expose churn patterns and turn them into retention opportunities.
+
+The dashboard follows a storytelling flow — starting from the size of the churn problem, moving through customer, service, and payment behavior, and ending with concrete business recommendations.
+
+
+🎯 BUSINESS OBJECTIVES
+
+1. Measure churn — quantify the overall churn rate and the monthly revenue leaking out of the business.
+2. Segment risk — isolate high-risk cohorts based on tenure thresholds and demographic profiles.
+3. Explain the drivers — link churn to contract commitment and payment friction.
+4. Assess services — expose vulnerabilities in core and add-on services such as fiber optic, security, backup, and tech support.
+5. Act on insight — convert the findings into precise, data-driven retention strategies.
+
+
+📈 HEADLINE NUMBERS
+
+•  7,043 total customers, of which 1,869 churned — a 26.54% churn rate, leaving 73.46% retained.
+•  $456.12K in total monthly charges, with $139.13K lost to churn — 30.50% of monthly revenue.
+•  37.57 months average tenure for retained customers, against 17.98 months for churned ones.
+•  Month-to-month contracts churn at 42.71%, while two-year contracts churn at just 2.83%.
+
+
+📂 DATASET
+
+Customer-level records covering:
+
+•  Demographics — gender, senior or young citizen, partner, dependents.
+•  Tenure — months with the company.
+•  Contract type — month-to-month, one year, two year.
+•  Services — fiber optic, DSL, phone, multiple lines, security, backup, tech support.
+•  Billing and payment — electronic check, mailed check, bank transfer, credit card, paperless billing.
+•  Charges — monthly and total.
+•  Support — technical and administrative tickets.
+•  Churn status.
+
+
+🛠️ TOOLS AND TECHNOLOGIES
+
+Power BI  ·  DAX  ·  Power Query  ·  Data Modeling  ·  Data Visualization  ·  Business Intelligence  ·  Dashboard Storytelling
+
+
+🖥️ DASHBOARD WALKTHROUGH
+
+🏠 Landing Page
+Introduces the project and provides navigation into the analytical report.
+
+📊 Demographic Analysis
+Profiles the customer base — gender, senior or young citizen status, partner status, and dependents — against churn behavior.
+•  Churn is almost identical across genders: 26.92% for female and 26.16% for male customers.
+•  Demographics alone do not explain churn, which shifts the investigation toward contracts, services, and payment behavior.
+
+📅 Tenure and Contracts
+Evaluates how long customers stay and how contract commitment affects retention.
+•  Retained customers average 37.57 months of tenure, against 17.98 months for churned customers.
+•  Month-to-month: 42.71% churn across 3,875 customers — the single largest risk group.
+•  One-year: 11.27% churn.  Two-year: 2.83% churn.
+
+🎫 Tickets and Support Interactions
+Analyzes administrative and technical ticket volume across segments.
+•  Senior citizens churn at 41.68% with 586 admin tickets, against 23.61% for young citizens with 3,046 admin tickets.
+•  Admin tickets split 2,747 for retained customers against 885 for churned ones, revealing distinct support-friction patterns per group.
+
+💰 Charge Analysis
+Breaks down total and monthly charges across demographics and retention cohorts.
+•  Total charges: $13.19M from retained customers, against $2.86M from churned customers.
+•  Monthly charges: $364.96K from young citizens and $91.15K from senior citizens.
+•  Retained customers contribute $316.99K monthly, against $139.13K lost to churn.
+
+💳 Payment Analysis
+Examines payment methods, paperless billing, and their correlation with dropout.
+•  Electronic check: 45.29% churn across 2,365 customers — by far the highest-risk method.
+•  Mailed check: 19.11%.  Bank transfer: 16.71%.  Credit card: 15.24%.
+•  Automated payment methods correlate with markedly lower churn.
+
+🌐 Services Analysis
+Evaluates core connectivity options alongside value-added services.
+•  Internet: fiber optic churns at 41.89%, DSL at 18.96%, and no internet service at 7.40%.
+•  Online security: 41.77% churn without it, against 14.61% with it.
+•  Online backup: 39.93% churn without it, against 21.53% with it.
+•  Tech support: 41.64% churn without it, against 15.17% with it.
+•  Add-on services act as strong retention anchors — customers without them churn roughly three times more often.
+
+
+💡 STRATEGIC RECOMMENDATIONS
+
+01  Contract strategy — move customers off month-to-month plans, which churn at 42.71%, using targeted upgrade incentives and loyalty discounts.
+
+02  Early-tenure retention — churned customers last only 17.98 months on average, so strengthen onboarding and proactive engagement in the first year of the lifecycle.
+
+03  Revenue protection — recover the $139.13K monthly loss, 30.50% of revenue, by prioritizing high-value cohorts for tailored retention offers.
+
+04  Service experience — watch senior citizens and repeat ticket submitters, and resolve friction points before cancellation.
+
+05  Payment experience — migrate customers away from electronic checks, which churn at 45.29%, toward automatic bank transfer or credit card.
+
+
+🚀 FUTURE IMPROVEMENTS
+
+•  Predictive churn modeling — score individual churn probability with classification models such as Random Forest or XGBoost via Python or R.
+•  Customer Lifetime Value forecasting — estimate long-term customer value with advanced DAX and regression to optimize acquisition cost.
+•  Automated risk alerts — trigger Power BI and Power Automate notifications when ticket volume or billing patterns spike.
+•  What-if scenario simulator — model revenue saved under different contract and discount strategies using parameters.
+•  RFM and behavioral clustering — group customers by recency, frequency, and monetary value to drive automated retention campaigns.`,
+  images: [
+    'assets/Projects_data/Customer_Churn_Analysis/0.png',
+    'assets/Projects_data/Customer_Churn_Analysis/1.png',
+    'assets/Projects_data/Customer_Churn_Analysis/2.png',
+    'assets/Projects_data/Customer_Churn_Analysis/3.png',
+    'assets/Projects_data/Customer_Churn_Analysis/4.png',
+    'assets/Projects_data/Customer_Churn_Analysis/5.png',
+    'assets/Projects_data/Customer_Churn_Analysis/6.png',
+    'assets/Projects_data/Customer_Churn_Analysis/7.png',
+    'assets/Projects_data/Customer_Churn_Analysis/8.png',
+    'assets/Projects_data/Customer_Churn_Analysis/9.png',
+    'assets/Projects_data/Customer_Churn_Analysis/10.png',
+    'assets/Projects_data/Customer_Churn_Analysis/11.png'
+  ]
+},
+ {
+  id: 'Weather_Analysis',
+  title: 'Weather Analytics & Forecasting Dashboard',
+  description: 'Built an end-to-end Power BI solution that pulls live and historical weather data from a REST API, flattens and normalizes the JSON response in Power Query, and presents forecasts and atmospheric metrics across multiple cities.',
+  image: 'assets/Projects_data/Weather_Analysis/1.png',
+  technologies: [
+    'Power BI',
+    'Power Query',
+    'REST API',
+    'JSON',
+    'ETL',
+    'Data Normalization',
+    'Data Modeling'
+  ],
+  category: 'Power BI',
+  github: 'https://github.com/samehmohamed2610/Weather-Analysis.git',
+  details: `🌦️ WEATHER ANALYTICS & FORECASTING DASHBOARD
+
+A weather analysis and forecasting project that pulls data from a Weather API and processes it entirely inside Power BI to deliver an interactive, professional dashboard.
+
+
+📌 OVERVIEW
+
+The project retrieves live and historical weather data through a REST API, then cleans, transforms, and restructures it to deliver accurate analytical insight into temperature, humidity, wind speed, and UV index across several cities — including Alexandria, Cairo (Abbasia), and Aswan.
+
+
+⚙️ ETL PIPELINE AND DATA PROCESSING
+
+The data passes through three main stages before it reaches the report.
+
+A. Data Extraction
+•  Connected the Weather API directly to Power BI to retrieve weather data in JSON format.
+•  Extracted detailed fields including current temperature, upcoming daily forecasts, sunrise and sunset times, humidity, and wind speed.
+
+B. Data Transformation and Cleaning (Power Query)
+•  Missing values — verified that core fields contain no blanks that could distort the visuals.
+•  Data types and formats — standardized date and time formatting so it aligns with the hourly and daily time displays.
+•  Column filtering — removed unnecessary fields to reduce the data volume and speed up dashboard performance.
+
+C. Data Normalization
+•  Restructured the tables produced by the API response through JSON flattening and normalization, unnesting the raw payload into organized relational tables that simplify relationships and measure calculations.
+
+
+📊 DASHBOARD FEATURES AND KEY METRICS
+
+The dashboard uses a dark theme designed for comfortable extended viewing, and contains the following sections.
+
+🌡️ Current Weather Card
+•  Shows the current temperature for Alexandria (29.8 °C) with the weather condition (Sunny) and the time of the last update.
+•  Supports quick switching between cities such as Abbasia and Aswan.
+
+🕐 Hourly Forecast
+•  Line chart tracking how temperature changes across the day, from 12 AM through 9 PM.
+
+📅 Daily Forecast
+•  Detailed table showing the daily weather condition alongside minimum and maximum temperatures.
+
+🌍 Environmental and Atmospheric Metrics
+•  Humidity: 59%.
+•  Wind speed: 17.6 km/h.
+•  Pressure: 29.79 inHg.
+•  Visibility: 10 km.
+•  UV index.
+•  Precipitation: expected rainfall.
+
+🌅 Astronomical Data
+•  Sunrise at 6:26 AM and sunset at 7:29 PM.
+
+
+🛠️ TOOLS AND TECHNOLOGIES
+
+Power BI  ·  Power Query  ·  REST API Integration  ·  JSON Flattening  ·  ETL  ·  Data Normalization  ·  Data Modeling`,
+  images: [
+    'assets/Projects_data/Weather_Analysis/0.png',
+  ]
 }
   ];
 

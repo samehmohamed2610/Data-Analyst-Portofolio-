@@ -10,18 +10,18 @@ import { Component } from '@angular/core';
 export class AboutComponenet {
   personalInfo = {
     name: 'Sameh Elaraby',
-    introduction: `I'm a motivated and detail-oriented Data Analyst with hands-on experience in building scalable data solutions and managing complex databases. 
+    introduction: `I'm a motivated and detail-oriented Data Analyst with hands-on experience in building scalable data solutions and managing complex databases.
                   I specialize in transforming raw datasets into actionable insights through advanced data modeling, validation, and interactive Power BI dashboards.`,
-    additionalInfo: `I'm passionate about solving real-world business problems through clean data architecture and innovative analytical solutions. 
+    additionalInfo: `I'm passionate about solving real-world business problems through clean data architecture and innovative analytical solutions.
                     I hold a Bachelor's degree in Information Systems from Helwan University and have completed certifications in both ASP.NET development and Data Analysis.`,
     profileImage: 'assets/profile2.jpeg'
   };
 
   stats = [
-    { number: '3+', label: 'Projects Completed' },
+    { number: '6+', label: 'Projects Completed' },
     { number: '1+', label: 'Years Experience' },
     { number: 'A+', label: 'Graduation Project' },
-    { number: '10+', label: 'Technologies' }
+    { number: '15+', label: 'Technologies' }
   ];
 
   experiences = [

@@ -1,15 +1,21 @@
-# Node modules
-node_modules/
+# Dependencies
+/node_modules
 
-# Angular build
-dist/
+# Angular build output
+/dist
+/tmp
+/out-tsc
+/.angular/cache
 
-# IDE / editor files
-.vscode/
-.idea/
+# IDE
+/.idea
+/.vscode/*
+!/.vscode/extensions.json
 
-# Environment files
+# System
+.DS_Store
+Thumbs.db
+
+# Environment
 .env
-
-# Angular cache
-.angular/
+.env.local

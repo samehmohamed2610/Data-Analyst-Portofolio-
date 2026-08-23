@@ -70,6 +70,37 @@ export class ProjectsComponent {
             product-level demand, employee sales contribution, discount behavior, payment methods, and seasonal trends. Bookmarks
             were used to create a hidden filter panel, keeping slicers accessible without taking dashboard space, while drillthrough
             enables deeper analysis by year, quarter, month, and day of week.`,
+},
+    {
+  id: 'Customer_Churn_Analysis',
+  title: 'Customer Churn Analysis',
+  description: 'Built an end-to-end analytics solution analyzing customer churn patterns and identifying the contract, payment, and service factors that drive customer attrition.',
+  image: 'assets/Projects_data/Customer_Churn_Analysis/1.png',
+  technologies: ['Power BI', 'Power Query', 'DAX', 'Data Modeling', 'Star Schema'],
+  category: 'Power BI',
+  github: 'https://github.com/samehmohamed2610/Customer-Churn-Analysis.git',
+  details: `Built an end-to-end analytics solution using Power Query for data cleansing and transformation,
+            Power BI for star-schema data modeling, and DAX for advanced calculations. Analyzed 7,043 telco
+            customers across four domains: demographics, tenure and contracts, payments, and subscribed
+            services. Developed dynamic dashboards highlighting a 26.54% churn rate, $139.13K in lost monthly
+            revenue (30.50% of the total), and the two strongest churn drivers — month-to-month contracts at
+            42.71% and electronic-check payments at 45.29% — to support strategic retention decisions.`,
+},
+{
+  id: 'Weather_Analysis',
+  title: 'Weather Analysis',
+  description: 'Built an end-to-end analytics solution that retrieves live weather data from a REST API and transforms it into an interactive forecasting dashboard across multiple Egyptian cities.',
+  image: 'assets/Projects_data/Weather_Analysis/0.png',
+  technologies: ['Power BI', 'Power Query', 'REST API', 'JSON', 'ETL', 'Data Modeling'],
+  category: 'Power BI',
+  github: 'https://github.com/samehmohamed2610/Weather-Api.git',
+  details: `Built an end-to-end analytics solution using a Weather API as the data source, connected directly
+            to Power BI and returned as JSON. Applied Power Query for flattening, normalizing, and cleaning the
+            nested API response into relational tables, handling missing values, standardizing date and time
+            formats, and removing unused columns to improve performance. Developed a dark-themed interactive
+            dashboard covering current conditions, hourly and daily forecasts, atmospheric metrics such as
+            humidity, wind speed, pressure, visibility, and UV index, and astronomical data including sunrise
+            and sunset times — with quick switching between Alexandria, Abbasia, and Aswan.`,
 }
   ];
 
