@@ -101,6 +101,24 @@ export class ProjectsComponent {
             dashboard covering current conditions, hourly and daily forecasts, atmospheric metrics such as
             humidity, wind speed, pressure, visibility, and UV index, and astronomical data including sunrise
             and sunset times — with quick switching between Alexandria, Abbasia, and Aswan.`,
+},
+{
+  id: 'Business-performance',
+  title: 'Business Performance Dashboard',
+  description: 'Built an interactive Power BI dashboard analyzing sales performance, customer activity, retention & churn, customer value, and business growth.',
+  image: 'assets/Projects_data/Business Performance/1_portfolio.png',
+  technologies: ['Power BI',
+        'Power Query','DAX','Data Modeling','Star Schema','Time Intelligence','SVG'],
+  category: 'Power BI',
+  github: 'https://github.com/samehmohamed2610/Business-Sales.git',
+  details:`Built an end-to-end Business Performance Analytics solution using Power Query for data cleaning, transformation, and normalization, followed by Power BI for data modeling and interactive visualization.
+  Developed a structured star-schema data model with a dedicated Date dimension to support accurate time-based analysis and business reporting.
+  Created advanced DAX measures to analyze Total Sales, Total Orders, Active Customers, Customer Growth, Churn Rate, YOY Growth, MOM Growth, MTD, QTD, YTD, PYTD, and 4-Month Rolling Sales.
+  Developed customer value metrics including Average Customer Lifespan (ACL), Average Purchase Frequency (APF), Average Purchase Value (APV), Average Revenue Per Customer (ARPC), and Customer Lifetime Value (CLV).
+  Designed a professional interactive dashboard covering Sales Performance, Customer Activity, Retention & Churn, Customer Value, Growth Trends, and Yearly & Monthly Comparisons.
+  Implemented custom SVG-based KPI cards and a consistent dark professional UI to improve dashboard readability, visual hierarchy, and user experience.
+  The final solution transforms raw business data into clear, interactive, and actionable insights that support performance monitoring and data-driven decision-making.
+  `,
 }
   ];
 

@@ -439,6 +439,321 @@ Power BI  ·  Power Query  ·  REST API Integration  ·  JSON Flattening  ·  ET
   images: [
     'assets/Projects_data/Weather_Analysis/0.png',
   ]
+},
+ {
+  id: 'Business-performance',
+  title: 'Business Performance Dashboard',
+  description: 'Built an interactive Power BI dashboard analyzing sales performance, customer activity, retention & churn, customer value, and business growth.',
+  image:'assets/Projects_data/Business Performance/1_portfolio.png',
+  technologies: [
+     'Power BI',
+        'Power Query',
+        'DAX',
+        'Data Modeling',
+        'Star Schema',
+        'Time Intelligence',
+        'SVG'
+  ],
+  category: 'Power BI',
+  github: 'https://github.com/samehmohamed2610/Business-Sales.git',
+  details: `📊 BUSINESS PERFORMANCE DASHBOARD
+
+An end-to-end Business Intelligence project built in Power BI to analyze overall business performance across sales, customers, orders, retention, customer value, and growth trends.
+
+The project transforms raw business data through data cleaning, transformation, normalization, data modeling, and DAX calculations into an interactive executive dashboard designed for performance monitoring and data-driven decision-making.
+
+Developed by: Sameh Mohamed
+
+
+📌 OVERVIEW
+
+This dashboard provides a centralized view of business performance and allows users to monitor key commercial and customer metrics from a single interactive report.
+
+The analysis combines sales performance, customer activity, retention and churn, customer purchasing behavior, customer value, and time-based performance into one cohesive dashboard.
+
+The report follows a structured analytical flow — starting with high-level business KPIs, moving into sales and customer trends, and ending with deeper customer value and retention analysis.
+
+Interactive date filters allow users to explore performance across different periods and compare current results with previous periods.
+
+
+🎯 BUSINESS OBJECTIVES
+
+1. Monitor sales performance — track total sales and understand current performance across different time periods.
+
+2. Analyze customer activity — measure active customers, previous-month customers, and customer growth.
+
+3. Measure retention and churn — monitor customer churn and understand changes in the active customer base.
+
+4. Evaluate customer value — analyze customer lifespan, purchase frequency, purchase value, revenue per customer, and lifetime value.
+
+5. Compare business performance — evaluate YOY and MOM changes to identify growth and decline periods.
+
+6. Analyze sales trends — monitor monthly sales performance and the 4-month rolling sales trend.
+
+7. Support decision-making — transform raw business data into clear KPIs and interactive visual insights.
+
+
+📈 KEY PERFORMANCE INDICATORS
+
+The dashboard includes a comprehensive set of business and customer KPIs:
+
+• Total Sales
+• Total Orders
+• Active Customers
+• Previous Month Active Customers
+• Customer Growth Rate
+• Churn Rate
+• YOY Growth
+• MOM Growth
+• MTD Sales
+• QTD Sales
+• YTD Sales
+• Previous YTD (PYTD)
+• 4-Month Rolling Sales
+• Average Customer Lifespan (ACL)
+• Average Purchase Frequency (APF)
+• Average Purchase Value (APV)
+• Average Revenue Per Customer (ARPC)
+• Customer Lifetime Value (CLV)
+
+
+📂 DATA PREPARATION
+
+The project follows an end-to-end data preparation workflow before building the final dashboard.
+
+• Data profiling — reviewed available fields, data types, missing values, duplicates, and business attributes.
+
+• Data cleaning — handled missing values, standardized data types, removed unnecessary fields, and prepared the dataset for analysis.
+
+• Data transformation — reshaped and transformed the source data using Power Query.
+
+• Data normalization — organized business entities and transactional information into a structured analytical model.
+
+• Data validation — checked data consistency and KPI calculations against the underlying business data.
+
+
+🗄️ DATA MODELING
+
+A structured analytical data model was developed in Power BI following a star-schema approach.
+
+The model separates transactional information from descriptive dimensions to improve analytical flexibility, filtering, and time-based calculations.
+
+A dedicated Date dimension was used to support:
+
+• Monthly analysis
+• MTD calculations
+• QTD calculations
+• YTD calculations
+• Previous YTD comparisons
+• YOY analysis
+• MOM analysis
+• Rolling-period analysis
+
+
+🧮 DAX & TIME INTELLIGENCE
+
+DAX was used to create dynamic business KPIs and advanced time-intelligence calculations.
+
+The model includes calculations for:
+
+• Current-period performance
+• Previous-period comparisons
+• Year-over-Year growth
+• Month-over-Month growth
+• Month-to-Date
+• Quarter-to-Date
+• Year-to-Date
+• Previous Year-to-Date
+• 4-Month Rolling Sales
+• Customer growth
+• Churn
+• Customer lifetime value
+
+These measures dynamically respond to the selected date and dashboard filters.
+
+
+🖥️ DASHBOARD WALKTHROUGH
+
+🏠 Executive Overview
+
+The dashboard starts with a high-level business overview containing the main KPI cards for sales, customers, orders, and retention.
+
+The top section provides an immediate understanding of the selected business period and highlights positive or negative growth using dynamic indicators.
+
+
+💰 Sales Performance
+
+The Sales Performance section focuses on the most important sales KPIs:
+
+• Total Sales
+• Previous YTD
+• YOY Growth
+• MOM Growth
+• MTD Sales
+• QTD Sales
+• YTD Sales
+• PYTD
+
+This section makes it possible to compare current sales performance with previous periods and quickly identify changes in business momentum.
+
+
+📈 Sales Trend
+
+The Sales Trend visual analyzes monthly sales performance together with the 4-Month Rolling Sales measure.
+
+The combination of monthly sales and rolling performance helps reduce short-term fluctuations and provides a clearer view of the underlying sales trend.
+
+
+👥 Customer Activity
+
+The Customer Activity section monitors the current customer base and its movement over time.
+
+Key metrics include:
+
+• Active Customers
+• Previous Month Active Customers
+• Customer Growth Rate
+• Monthly Customer Growth
+
+This allows users to identify changes in customer activity and monitor whether the active customer base is expanding or declining.
+
+
+🛒 Orders Performance
+
+The Orders Performance section focuses on total order volume and provides an additional perspective on business activity alongside sales performance.
+
+The combination of sales and orders helps provide a broader understanding of transaction activity.
+
+
+🔄 Retention & Churn
+
+The Retention & Churn section monitors customer churn and customer retention.
+
+Key metrics include:
+
+• Churn Rate
+• Customer Growth
+• Customer Retention
+
+Dynamic indicators make it easier to identify periods where customer activity is improving or declining.
+
+
+💎 Customer Value
+
+The Customer Value section evaluates the economic value and purchasing behavior of customers.
+
+The analysis includes:
+
+• ACL — Average Customer Lifespan
+• APF — Average Purchase Frequency
+• APV — Average Purchase Value
+• ARPC — Average Revenue Per Customer
+• CLV — Customer Lifetime Value
+
+These KPIs provide a deeper view of customer behavior beyond simple customer counts.
+
+
+🎨 DASHBOARD DESIGN
+
+The dashboard was designed with a modern dark professional theme focused on readability and visual hierarchy.
+
+Design elements include:
+
+• Dark teal dashboard background
+• Consistent turquoise borders and accents
+• Green positive-growth indicators
+• Red negative-growth indicators
+• Custom SVG KPI cards
+• Structured section headers
+• Interactive slicers
+• Consistent spacing and alignment
+• Clear KPI hierarchy
+• Executive-style visual layout
+
+Custom SVG visuals were developed to create a more flexible and professional KPI-card experience while keeping the existing DAX measures unchanged.
+
+
+🛠️ TOOLS AND TECHNOLOGIES
+
+Power BI · Power Query · DAX · Data Modeling · Star Schema · Time Intelligence · Data Visualization · SVG · Business Intelligence · Dashboard Design
+
+
+🔄 PROJECT WORKFLOW
+
+Raw Data
+    ↓
+Data Profiling
+    ↓
+Data Cleaning
+    ↓
+Transformation
+    ↓
+Normalization
+    ↓
+Data Modeling
+    ↓
+Date Dimension
+    ↓
+DAX Measures
+    ↓
+KPI Development
+    ↓
+Dashboard Visualization
+    ↓
+Interactive Filters
+    ↓
+Final Business Dashboard
+
+
+💡 BUSINESS INSIGHTS
+
+The dashboard is designed to help stakeholders answer important business questions such as:
+
+• How are total sales performing?
+• How does current sales performance compare with previous periods?
+• Is sales growth positive or negative?
+• How many active customers are currently engaged?
+• How is the customer base changing month over month?
+• What is the current churn rate?
+• How much revenue is generated per customer?
+• How frequently do customers purchase?
+• What is the average customer lifespan?
+• What is the estimated customer lifetime value?
+• What is the current monthly sales trend?
+• How does the rolling sales performance compare with monthly sales?
+
+
+🚀 FUTURE IMPROVEMENTS
+
+• Predictive sales forecasting — use statistical or machine-learning models to forecast future sales.
+
+• Customer churn prediction — build a predictive model to identify customers with a higher probability of churn.
+
+• Customer segmentation — apply RFM analysis and clustering techniques to identify customer segments based on purchasing behavior.
+
+• Automated alerts — integrate Power BI with Power Automate to notify stakeholders when important KPIs reach predefined thresholds.
+
+• What-if analysis — introduce scenario parameters to simulate changes in sales, customer growth, retention, and pricing.
+
+• Advanced customer lifetime value forecasting — extend the current CLV analysis with predictive customer behavior models.
+
+• Drillthrough analysis — provide deeper customer, product, and transaction-level investigation from the executive dashboard.
+
+
+📌 FINAL OUTCOME
+
+The final solution provides an interactive Business Performance Dashboard that brings together sales, customer activity, orders, retention, customer value, and growth analysis in one centralized reporting environment.
+
+The project demonstrates an end-to-end Power BI workflow — from raw data preparation and transformation to data modeling, DAX development, time intelligence, custom SVG visualization, and professional dashboard design.
+
+The result is a scalable analytical solution designed to transform raw business data into clear, interactive, and actionable business insights.
+`,
+images:
+  [
+    'assets/Projects_data/Business Performance/1_portfolio.png',
+    'assets/Projects_data/Business Performance/2_portfolio.png',
+    'assets/Projects_data/Business Performance/3_portfolio.png',
+  ]
 }
   ];
 
