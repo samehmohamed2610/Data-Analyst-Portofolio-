@@ -18,7 +18,7 @@ export class AboutComponenet {
   };
 
   stats = [
-    { number: '7+', label: 'Projects Completed' },
+    { number: '8+', label: 'Projects Completed' },
     { number: '1+', label: 'Years Experience' },
     { number: 'A+', label: 'Graduation Project' },
     { number: '15+', label: 'Technologies' }

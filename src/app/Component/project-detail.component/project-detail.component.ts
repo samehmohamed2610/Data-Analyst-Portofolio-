@@ -229,8 +229,6 @@ Bookmarks were used to house all slicers inside a hidden filter panel, keeping t
     'Power Query',
     'DAX',
     'Data Modeling',
-    'Bookmarks',
-    'Drillthrough',
     'KPI Dashboards'
   ],
   category: 'Power BI',
@@ -753,6 +751,280 @@ images:
     'assets/Projects_data/Business Performance/1_portfolio.png',
     'assets/Projects_data/Business Performance/2_portfolio.png',
     'assets/Projects_data/Business Performance/3_portfolio.png',
+  ]
+},
+{
+  id: 'Energy-analysis',
+  title: 'Energy Analytics Dashboard',
+  description: 'Built an interactive Power BI dashboard analyzing water, electricity, and gas consumption and costs across cities, buildings, and years.',
+  image: 'assets/Projects_data/Energy Consumptions/Energy Consumptions_1.jpg',
+  technologies: [
+    'Power BI',
+    'Power Query',
+    'DAX',
+    'Data Modeling',
+    'Data Visualization',
+    'SVG'
+  ],
+  category: 'Power BI',
+  github: 'https://github.com/samehmohamed2610/Energy-Analysis.git',
+
+  details: `⚡ ENERGY ANALYTICS DASHBOARD
+
+  An end-to-end Energy Analytics project built in Power BI to analyze water, electricity, and gas consumption and costs across cities, buildings, and years.
+
+  The project transforms raw energy data through data cleaning, transformation, preparation, data modeling, and DAX calculations into an interactive dashboard designed for energy-performance monitoring and data-driven analysis.
+
+  Developed by: Sameh Mohamed
+
+
+  📌 OVERVIEW
+
+  This dashboard provides a centralized view of energy consumption and costs across different energy types, allowing users to monitor overall performance from a single interactive report.
+
+  The analysis combines water, electricity, and gas consumption with cost analysis across cities, buildings, and different years.
+
+  The report follows a structured analytical flow — starting with an overall energy overview, followed by dedicated analysis pages for Water, Electricity, and Gas consumption.
+
+  Interactive filters allow users to explore energy performance across different cities, buildings, and years.
+
+
+  🎯 BUSINESS OBJECTIVES
+
+  1. Monitor overall energy performance — track total energy consumption and total energy cost.
+
+  2. Analyze water consumption — understand water usage and related costs across different locations and buildings.
+
+  3. Analyze electricity consumption — monitor electricity usage and cost performance.
+
+  4. Analyze gas consumption — evaluate gas usage and associated costs.
+
+  5. Compare energy performance — analyze consumption across cities, buildings, and years.
+
+  6. Identify consumption patterns — understand how energy usage changes across different periods and locations.
+
+  7. Support decision-making — transform raw energy data into clear KPIs and interactive visual insights.
+
+
+  📈 KEY PERFORMANCE INDICATORS
+
+  The dashboard includes a set of energy and cost KPIs:
+
+  • Total Consumption
+  • Total Cost
+  • Total Buildings
+  • Water Consumption
+  • Electricity Consumption
+  • Gas Consumption
+  • Water Cost
+  • Electricity Cost
+  • Gas Cost
+  • Water Consumption Share
+  • Electricity Consumption Share
+  • Gas Consumption Share
+
+
+  📂 DATA PREPARATION
+
+  The project follows an end-to-end data preparation workflow before building the final dashboard.
+
+  • Data profiling — reviewed available fields, data types, missing values, duplicates, and energy-related attributes.
+
+  • Data cleaning — prepared the dataset, standardized data types, and removed unnecessary or inconsistent data.
+
+  • Data transformation — transformed and prepared the source data using Power Query.
+
+  • Data preparation — organized consumption, cost, building, city, and year information for analytical reporting.
+
+  • Data validation — checked the consistency of consumption and cost values before building the dashboard.
+
+
+  🗄️ DATA MODELING
+
+  A structured analytical data model was developed in Power BI to support energy consumption and cost analysis.
+
+  The model organizes energy-related information to allow flexible filtering and analysis across:
+
+  • Energy Type
+  • City
+  • Building
+  • Year
+  • Consumption
+  • Cost
+
+  The data model supports interactive analysis and dynamic KPI calculations throughout the dashboard.
+
+
+  🧮 DAX & ANALYTICAL MEASURES
+
+  DAX was used to create dynamic energy and cost KPIs.
+
+  The model includes calculations for:
+
+  • Total Energy Consumption
+  • Total Energy Cost
+  • Water Consumption
+  • Electricity Consumption
+  • Gas Consumption
+  • Water Cost
+  • Electricity Cost
+  • Gas Cost
+  • Consumption Share
+  • Energy Type Comparisons
+  • Dynamic Dashboard Insights
+
+  These measures dynamically respond to the selected dashboard filters.
+
+
+  🖥️ DASHBOARD WALKTHROUGH
+
+  🏠 Executive Overview
+
+  The dashboard starts with a high-level energy overview containing the main KPIs for total consumption, total cost, and overall energy performance.
+
+  The Overview page provides a centralized view of the energy portfolio and allows users to understand the distribution of consumption across Water, Electricity, and Gas.
+
+
+  💧 Water Consumption
+
+  The Water Consumption section focuses on analyzing water usage and associated costs.
+
+  The analysis allows users to explore water consumption across:
+
+  • Cities
+  • Buildings
+  • Years
+
+  This page provides a detailed view of water-performance patterns and helps identify differences in consumption across locations and periods.
+
+
+  ⚡ Electricity Consumption
+
+  The Electricity Consumption section focuses on electricity usage and cost analysis.
+
+  Users can analyze electricity performance across:
+
+  • Cities
+  • Buildings
+  • Years
+
+  This provides a clearer understanding of electricity consumption patterns and differences between locations.
+
+
+  🔥 Gas Consumption
+
+  The Gas Consumption section provides detailed analysis of gas usage and related costs.
+
+  The analysis covers:
+
+  • Cities
+  • Buildings
+  • Years
+
+  This allows users to compare gas consumption across different locations and time periods.
+
+
+  🎨 DASHBOARD DESIGN
+
+  The dashboard was designed with a modern dark professional theme focused on readability and visual hierarchy.
+
+  Design elements include:
+
+  • Dark futuristic dashboard background
+  • Neon cyan and blue accents
+  • Consistent KPI cards
+  • Custom SVG visual elements
+  • Interactive navigation
+  • Energy-themed visual identity
+  • Structured section headers
+  • Interactive slicers
+  • Consistent spacing and alignment
+  • Clear KPI hierarchy
+  • Professional dashboard layout
+
+  Custom SVG visuals were developed to create a more flexible and professional KPI-card experience and to maintain a consistent visual identity across the dashboard.
+
+
+  🛠️ TOOLS AND TECHNOLOGIES
+
+  Power BI · Power Query · DAX · Data Modeling · Data Visualization · SVG · Business Intelligence · Dashboard Design
+
+
+  🔄 PROJECT WORKFLOW
+
+  Raw Data
+      ↓
+  Data Profiling
+      ↓
+  Data Cleaning
+      ↓
+  Data Transformation
+      ↓
+  Data Preparation
+      ↓
+  Data Modeling
+      ↓
+  DAX Measures
+      ↓
+  KPI Development
+      ↓
+  Dashboard Visualization
+      ↓
+  Interactive Filters
+      ↓
+  Final Energy Analytics Dashboard
+
+
+  💡 ENERGY INSIGHTS
+
+  The dashboard is designed to help stakeholders answer important energy-performance questions such as:
+
+  • What is the total energy consumption?
+  • What is the total energy cost?
+  • Which energy type represents the largest share of total consumption?
+  • How much water is being consumed?
+  • How much electricity is being consumed?
+  • How much gas is being consumed?
+  • Which cities have higher energy consumption?
+  • Which buildings have higher consumption?
+  • How does consumption change across different years?
+  • What are the major differences between Water, Electricity, and Gas consumption?
+  • How do energy costs vary across different locations and energy types?
+
+
+  🚀 FUTURE IMPROVEMENTS
+
+  • Energy consumption forecasting — use statistical or machine-learning models to forecast future consumption.
+
+  • Anomaly detection — identify unusual increases or decreases in energy consumption.
+
+  • Energy efficiency analysis — introduce additional KPIs to compare consumption efficiency between buildings.
+
+  • Automated alerts — integrate Power BI with Power Automate to notify stakeholders when consumption exceeds predefined thresholds.
+
+  • What-if analysis — introduce scenario parameters to simulate potential changes in energy consumption and costs.
+
+  • Advanced benchmarking — compare buildings and cities against historical energy-performance benchmarks.
+
+  • Sustainability metrics — introduce additional environmental and sustainability indicators.
+
+
+  📌 FINAL OUTCOME
+
+  The final solution provides an interactive Energy Analytics Dashboard that brings together Water, Electricity, and Gas consumption and cost analysis in one centralized reporting environment.
+
+  The project demonstrates an end-to-end Power BI workflow — from raw data preparation and transformation to data modeling, DAX development, KPI development, custom SVG visualization, interactive navigation, and professional dashboard design.
+
+  The result is a scalable analytical solution designed to transform raw energy data into clear, interactive, and actionable energy-performance insights.
+  `,
+
+images:
+  [
+    'assets/Projects_data/Energy Consumptions/Energy Consumptions_1.jpg',
+    'assets/Projects_data/Energy Consumptions/Energy Consumptions_2.jpg',
+    'assets/Projects_data/Energy Consumptions/Energy Consumptions_3.jpg',
+    'assets/Projects_data/Energy Consumptions/Energy Consumptions_4.jpg'
+
   ]
 }
   ];

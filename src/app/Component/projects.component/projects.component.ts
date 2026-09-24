@@ -119,6 +119,25 @@ export class ProjectsComponent {
   Implemented custom SVG-based KPI cards and a consistent dark professional UI to improve dashboard readability, visual hierarchy, and user experience.
   The final solution transforms raw business data into clear, interactive, and actionable insights that support performance monitoring and data-driven decision-making.
   `,
+},
+{
+  id: 'Energy-analysis',
+  title: 'Energy Analytics Dashboard',
+  description: 'Built an interactive Power BI dashboard analyzing water, electricity, and gas consumption and costs across cities, buildings, and years.',
+  image: 'assets/Projects_data/Energy Consumptions/Energy Consumptions_1.jpg',
+  technologies: ['Power BI',
+        'Power Query','DAX','Data Modeling','Star Schema','KPI Dashboards','SVG'],
+  category: 'Power BI',
+  github: 'https://github.com/samehmohamed2610/Energy-Analysis.git',
+  details:`Built an end-to-end Energy Analytics solution using Power Query for data cleaning, transformation, and preparation, followed by Power BI for data modeling and interactive visualization.
+  Developed a structured data model to support accurate analysis of energy consumption and costs across different cities, buildings, and years.
+  Created analytical DAX measures to track Total Consumption, Total Cost, Water Consumption, Electricity Consumption, Gas Consumption, and related cost metrics.
+  Designed dedicated dashboard pages for Overview, Water Consumption, Electricity Consumption, and Gas Consumption to provide detailed energy-performance analysis.
+  Analyzed energy consumption and costs across multiple cities and buildings, with year-based analysis covering different periods.
+  Developed interactive KPI cards, donut charts, comparison visuals, and dynamic insights to provide a clear overview of overall energy performance.
+  Implemented custom SVG-based visual elements and a professional dark/neon UI with interactive navigation to improve dashboard readability, visual hierarchy, and user experience.
+  The final solution transforms energy consumption data into clear, interactive, and actionable insights that support energy-performance monitoring and data-driven analysis.
+  `,
 }
   ];
 
