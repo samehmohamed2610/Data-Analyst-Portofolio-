@@ -1023,7 +1023,8 @@ images:
     'assets/Projects_data/Energy Consumptions/Energy Consumptions_1.jpg',
     'assets/Projects_data/Energy Consumptions/Energy Consumptions_2.jpg',
     'assets/Projects_data/Energy Consumptions/Energy Consumptions_3.jpg',
-    'assets/Projects_data/Energy Consumptions/Energy Consumptions_4.jpg'
+    'assets/Projects_data/Energy Consumptions/Energy Consumptions_4.jpg',
+    'assets/Projects_data/Energy Consumptions/Energy Consumptions_5.jpg'
 
   ]
 }
